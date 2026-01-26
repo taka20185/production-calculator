@@ -1,0 +1,64 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>びしょびしょの美少女</title>
+
+  <!-- ローカルファイルのみ使用（通信なし） -->
+  <link rel="stylesheet" href="water.css">
+  <script src="jquery-4.0.0.min.js"></script>
+  <meta name="description" content="本プログラムは端末上でのみ動作し、インターネットには一切の情報を送信しません。">
+</head>
+<body>
+
+  <h1>びしょびしょの美少女</h1>
+
+  <p>
+    本プログラムは端末上でのみ動作し、インターネット通信は行いません。<br>
+    このプログラムは個人使用を目的としており、<strong>それ以外の使用において発生した損害等については一切責任を負いません。</strong>
+  </p>
+
+  <h2>入力</h2>
+
+  <label>昼勤 生産計画台数 (A)
+    <input type="number" id="A">
+  </label>
+
+  <label>夜勤 生産計画台数 (B)
+    <input type="number" id="B">
+  </label>
+
+  <label>昼勤 生産台数 (C)
+    <input type="number" id="C">
+  </label>
+
+  <label>夜勤 生産台数 (D)
+    <input type="number" id="D">
+  </label>
+
+  <label>前日までの生産台数合計 (E)
+    <input type="number" id="E">
+  </label>
+
+  <label>前日までの異差合計 (G)
+    <input type="number" id="G">
+  </label>
+
+  <button id="calc">計算</button>
+
+  <h2>結果</h2>
+
+  <ul>
+    <li>本日の生産台数：<span id="todayTotal"></span></li>
+    <li>本日までの合計生産台数 (F)：<span id="totalToDate"></span></li>
+    <li>昼勤の異差 (A-C)：<span id="diffDay"></span></li>
+    <li>夜勤の異差 (B-D)：<span id="diffNight"></span></li>
+    <li>本日の異差合計：<span id="diffToday"></span></li>
+    <li>本日までの異差合計：<span id="diffToDate"></span></li>
+  </ul>
+
+  <h3 id="checkResult"></h3>
+  <script src="script.js"></script>
+</body>
+</html>
