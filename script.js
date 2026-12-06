@@ -41,3 +41,15 @@ $('#calc').on('click', function () {
   );
 
 });
+
+
+// サービスワーカーの登録を行う
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('serviceWorker.js').then(function(registration) {
+    // 登録成功
+    console.log('ServiceWorkerの登録に成功しました。', registration.scope);
+  }).catch(function(err) {
+    // 登録失敗
+    console.log('ServiceWorkerの登録に失敗しました。', err);
+  });
+};
